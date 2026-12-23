@@ -42,7 +42,7 @@ system ready.
                          |___/
 ```
 
-<img src="./assets/ansh-ascii.png" width="100%" height="700" alt="Ansh Soni ASCII Portrait">
+<img src="./assets/ansh-ascii.png" width="100%" height="775" alt="Ansh Soni ASCII Portrait">
 
 </td>
 
@@ -87,11 +87,15 @@ INTERESTS
 
 STATUS: LEARNING
 
-█████████████████████████████████████████████░░░░░░░░░░░
+██████████████████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░
 
 STATUS: BUILDING
 
-████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+██████████████████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░
+
+STATUS: EXPLORING
+
+██████████████████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░
 
 ```
 
